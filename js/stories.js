@@ -2,7 +2,7 @@
    To add a new day, add stories with a new `edition` date (YYYY-MM-DD).
    Optional photo: img: { url, credit, creditUrl } */
 (function () {
-  var D = '2026-12-19', D2 = '2026-12-20', D3 = '2026-12-21';
+  var D = '2026-12-19', D2 = '2026-12-20', D3 = '2026-12-21', D4 = '2026-12-22';
   var GGG5 = { name: 'Good Good Good roundup, 5 Dec 2026', url: 'https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026' };
   var GGG12 = { name: 'Good Good Good roundup, 12 Dec 2026', url: 'https://www.goodgoodgood.co/articles/good-news-this-week-december-12-2026' };
 
@@ -180,6 +180,27 @@
     { n: 41, edition: D3, cat: 'energy', glyph: 'bulb',
       title: 'A UK fund for energy equipment makers adds transformers and switchgear',
       summary: 'The Great British Energy Supply Chain Fund widened its list of eligible components from 29 to 33, with £300 million in grants, and extended the application deadline to 10 December 2027.',
-      when: 'Published 21 Dec 2026', src: { name: 'Karmactive', url: 'https://www.karmactive.com/uk-energy-supply-chain-fund-expands-transformers-switchgear-300-million/' }, alt: 'A light bulb' }
+      when: 'Published 21 Dec 2026', src: { name: 'Karmactive', url: 'https://www.karmactive.com/uk-energy-supply-chain-fund-expands-transformers-switchgear-300-million/' }, alt: 'A light bulb' },
+    { n: 42, edition: D4, cat: 'energy', glyph: 'solar',
+      title: 'A floating solar array now powers an Ohio water treatment plant',
+      summary: 'A 2 MW floating solar array on the drinking-water reservoir in Lima, Ohio, produces enough electricity to run the treatment plant and its offices, with the surplus going into the town supply. The array was switched on in August, and the project is expected to save $10 million in energy costs against a build cost of about $2 million.',
+      when: 'Published 21 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/' }, alt: 'A solar panel' },
+    { n: 43, edition: D4, cat: 'kind', glyph: 'heart',
+      title: 'A São Paulo barber makes free hairpieces for children who have lost their hair',
+      summary: 'Francisco Oliveira makes custom hair prostheses for children who lost hair through burns, alopecia, infections, animal attacks or accidents. The report says he has helped more than 200 children. He pays for it from his hair studio income, at roughly $1,000 a piece, and families pay nothing.',
+      when: 'Published 21 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/' }, alt: 'A heart' },
+    { n: 44, edition: D4, cat: 'kind', glyph: 'coin',
+      title: 'A non-verbal autistic man recycled one million cans and bottles and raised A$32,000 for charity',
+      summary: 'Ryan Gilligan of Canberra works with RecycleAbilities, a social enterprise his mother founded in 2021. The report says the recycling raised A$32,000 for charity.',
+      when: 'Published 21 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/' }, alt: 'A coin' },
+    { n: 45, edition: D4, cat: 'kind', glyph: 'bulb',
+      title: 'Prague has turned kindergarten drawings into Christmas lights',
+      summary: 'Twelve street decorations in Prague 3 copy drawings made by children from local kindergartens. Seven are new this year, added to five from last year, and they stay up until 6 January.',
+      when: 'Published 21 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/' }, alt: 'A light bulb' },
+    { n: 46, edition: D4, cat: 'science', glyph: 'solar',
+      title: 'A simple extra coating step lifted a lab solar cell to 26.53% efficiency',
+      summary: 'Chinese researchers added a treatment step to a perovskite solar cell and reached 26.53% efficiency, against 25.18% for the untreated cell. After 600 hours at 65°C the treated cells kept 88% of their performance, against 65% for the untreated ones.',
+      note: 'Small laboratory cells. The study doesn\'t show how long a commercial panel would last or whether the method works at scale.',
+      when: 'Published 22 Dec 2026', src: { name: 'Karmactive', url: 'https://www.karmactive.com/perovskite-solar-cell-26-53-percent-efficiency-4pba-fix/' }, alt: 'A solar panel' }
   ];
 })();
