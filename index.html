@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lightshift | Good news, every day</title>
+<meta name="description" content="Lightshift gathers good news from around the world every day. Short summaries of positive stories, each linked to the publisher that reported it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DM+Mono:wght@500&family=Fraunces:opsz,wght@9..144,700;9..144,800;9..144,900&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="today">
+<div id="site-header"></div>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Daily good news</p>
+        <h1>Lightshift</h1>
+        <p class="lede">Leave the dark cloud behind. Good news from around the world, gathered daily.</p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#today">Read today's good news</a>
+          <a class="btn btn-line" href="archive.html">Browse past editions</a>
+        </div>
+      </div>
+      <div id="heroArt" class="hero-art"></div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="noticeTitle">
+    <div class="notice">
+      <h2 id="noticeTitle">A compilation, not a newsroom</h2>
+      <p>Lightshift does not report or write news. Each story is a short summary of something published by another outlet. The publisher is named on every card, with a link to the original. All reporting belongs to those publishers.</p>
+    </div>
+  </section>
+
+  <section class="wrap section" id="today">
+    <div class="section-head">
+      <div>
+        <h2 id="edTitle">Today's good news</h2>
+        <p class="muted" id="edSub"></p>
+      </div>
+      <a class="text-link" id="seeAll" href="archive.html">See every story &rarr;</a>
+    </div>
+    <div class="chips" id="chips" role="navigation" aria-label="Browse by topic"></div>
+    <div class="grid" id="grid"></div>
+    <p class="more"><a class="btn btn-line" id="seeAll2" href="archive.html">See all stories from this edition</a></p>
+  </section>
+
+  <section class="band">
+    <div class="wrap band-inner">
+      <div>
+        <h2>Keep the good news coming</h2>
+        <p>Lightshift is free to read. If it lifts your day, a small donation helps Nonofo Productions keep it going.</p>
+      </div>
+      <a class="btn btn-donate" href="https://paypal.me/NonofoGames" target="_blank" rel="noopener">Donate with PayPal</a>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/art.js"></script>
+<script src="js/stories.js"></script>
+<script src="js/app.js"></script>
+<script>LS.initToday();</script>
+</body>
+</html>
