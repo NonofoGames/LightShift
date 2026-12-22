@@ -2,10 +2,11 @@
    To add a new day, add stories with a new `edition` date (YYYY-MM-DD).
    Optional photo: img: { url, credit, creditUrl } */
 (function () {
-  var D = '2026-12-19', D2 = '2026-12-20', D3 = '2026-12-21', D4 = '2026-12-22';
+  var D = '2026-12-19', D2 = '2026-12-20', D3 = '2026-12-21', D4 = '2026-12-22', D5 = '2026-12-23';
   var GGG5 = { name: 'Good Good Good roundup, 5 Dec 2026', url: 'https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026' };
   var GGG12 = { name: 'Good Good Good roundup, 12 Dec 2026', url: 'https://www.goodgoodgood.co/articles/good-news-this-week-december-12-2026' };
 
+  var PN51 = { name: 'Positive News weekly roundup, week 51 of 2026', url: 'https://www.positive.news/society/good-news-stories-from-week-51-of-2026/' };
   var GGG19 = { name: 'Good Good Good roundup, 19 Dec 2026', url: 'https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026' };
 
   window.STORIES = [
@@ -201,6 +202,51 @@
       title: 'A simple extra coating step lifted a lab solar cell to 26.53% efficiency',
       summary: 'Chinese researchers added a treatment step to a perovskite solar cell and reached 26.53% efficiency, against 25.18% for the untreated cell. After 600 hours at 65°C the treated cells kept 88% of their performance, against 65% for the untreated ones.',
       note: 'Small laboratory cells. The study doesn\'t show how long a commercial panel would last or whether the method works at scale.',
-      when: 'Published 22 Dec 2026', src: { name: 'Karmactive', url: 'https://www.karmactive.com/perovskite-solar-cell-26-53-percent-efficiency-4pba-fix/' }, alt: 'A solar panel' }
+      when: 'Published 22 Dec 2026', src: { name: 'Karmactive', url: 'https://www.karmactive.com/perovskite-solar-cell-26-53-percent-efficiency-4pba-fix/' }, alt: 'A solar panel' },
+    { n: 47, edition: D2, cat: 'science', glyph: 'telescope',
+      title: 'NASA released festive space images of a snow angel, a reindeer and a Christmas tree made of stars',
+      summary: 'Telescopes including NASA\'s Chandra X-ray Observatory produced a set of star-forming region images. The snow angel is Sharpless 2-106, the reindeer is Sharpless 2-190 and the Christmas tree is NGC 2264.',
+      when: 'Published 20 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/' }, alt: 'A telescope' },
+    { n: 48, edition: D2, cat: 'science', glyph: 'drop',
+      title: 'Scientists watched how PFAS "forever chemicals" break down under extreme heat',
+      summary: 'Researchers at NJIT and the University of Missouri used flame-based mass spectrometry to catch short-lived chemicals formed as PFAS break apart. The work, in Nature Communications, could help improve heat treatment of contaminated soil and waste.',
+      note: 'Understanding the early steps does not show complete destruction, and what happens to the fluorine is still unresolved.',
+      when: 'Published 20 Dec 2026', src: { name: 'ScienceDaily', url: 'https://www.sciencedaily.com/releases/2026/12/261218015830.htm' }, alt: 'A water drop' },
+    { n: 49, edition: D3, cat: 'kind', glyph: 'heart',
+      title: 'An Amazon driver who sang for a doorbell camera received $5,170',
+      summary: 'Amos Jackson sang "Have Yourself a Merry Little Christmas" for a family\'s Ring camera in Canton, Georgia. The family\'s $500 gift grew to $5,170 after more than 190 people donated through GoFundMe.',
+      when: 'Published 21 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/' }, alt: 'A heart' },
+    { n: 50, edition: D3, cat: 'kind', glyph: 'heart',
+      title: 'A neighbourhood potluck that drew 500 New Yorkers has spread to more than 30 cities',
+      summary: 'The Longest Table began in Chelsea in 2022 and has since held 210 tables with more than 80,000 participants. In a Barnard College survey of attendees, 83% said they felt less lonely.',
+      when: 'Published 21 Dec 2026', src: { name: 'Good Good Good', url: 'https://www.goodgoodgood.co/articles/the-longest-table-community-potluck-nonprofit' }, alt: 'A heart' },
+    { n: 51, edition: D4, cat: 'health', glyph: 'shield',
+      title: 'Bhutan has been certified malaria-free by the WHO',
+      summary: 'Bhutan reported nearly 40,000 malaria cases in 1994. It adopted a national malaria emergency strategy in 2010, investigating and responding to every reported case.',
+      when: 'Found in the Positive News roundup, week 51', src: { name: 'World Health Organization', url: null }, via: PN51, alt: 'A shield with a tick' },
+    { n: 52, edition: D4, cat: 'health', glyph: 'heart',
+      title: 'UK life expectancy has reached a record high',
+      summary: 'The ONS says a girl born in 2023 to 2025 can expect to live 83.3 years and a boy 79.4 years, both records. Life expectancy dipped during the pandemic and has since recovered, mainly because fewer people over 60 are dying.',
+      when: 'Found in the Positive News roundup, week 51', src: { name: 'Office for National Statistics', url: 'https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/lifeexpectancies/bulletins/nationallifetablesunitedkingdom/2023to2025' }, via: PN51, alt: 'A heart' },
+    { n: 53, edition: D4, cat: 'kind', glyph: 'paw',
+      title: 'A shelter dog given three months to live has outlived that prognosis by seven years',
+      summary: 'Gibson arrived at Best Friends in Los Angeles in 2019 with a fast-growing tumour. Seven years later he is described as cancer-free and happy, and he is still looking for a quiet, adult-only home.',
+      when: 'Published 18 Dec 2026', src: { name: 'Good Good Good', url: 'https://www.goodgoodgood.co/articles/shelter-dog-gibson-best-friends-animal-society' }, alt: 'A paw print' },
+    { n: 54, edition: D5, cat: 'nature', glyph: 'fish',
+      title: 'Marine protected areas bring fish and reefs back, given time',
+      summary: 'Positive News reports that fish biomass in Turkey\'s Gokova Bay no-fishing zones is about ten times higher than in unprotected waters, and that Zanzibar\'s Chumbe Island has nearly eight times more valuable fish after three decades. Only about 3.2% of the ocean is fully or highly protected so far.',
+      when: 'Published 16 Dec 2026, updated 21 Dec', src: { name: 'Positive News', url: 'https://www.positive.news/society/what-happens-when-we-give-the-oceans-time/' }, alt: 'A fish' },
+    { n: 55, edition: D5, cat: 'nature', glyph: 'tree',
+      title: 'Reintroduced bison are helping rare bees in Canada',
+      summary: 'Researchers at the University of Manitoba found two extremely rare bee species at a bison range in Manitoba that is home to about 6,000 bison. Bison create varied habitats, including wildflower grasslands.',
+      when: 'Found in the Positive News roundup, week 51', src: { name: 'University of Manitoba researchers', url: null }, via: PN51, alt: 'A tree' },
+    { n: 56, edition: D5, cat: 'energy', glyph: 'bulb',
+      title: 'Old UK coal plant sites are now hosting battery storage',
+      summary: 'Ember research says about a third of the grid connections left at former coal plants are now used for grid-scale batteries, which helps the UK lead Europe in battery storage.',
+      when: 'Found in the Positive News roundup, week 51', src: { name: 'Ember', url: null }, via: PN51, alt: 'A light bulb' },
+    { n: 57, edition: D5, cat: 'energy', glyph: 'car',
+      title: 'Electric car sales jumped in several countries after the Hormuz crisis',
+      summary: 'Ember data reported by Positive News shows electric car sales growth from March to August of 165% in New Zealand, 136% in Australia, 124% in Chile and 58% in India, compared with 11%, 5%, 7% and 17% in the previous six months.',
+      when: 'Found in the Positive News roundup, week 51', src: { name: 'Ember', url: null }, via: PN51, alt: 'An electric car' }
   ];
 })();
