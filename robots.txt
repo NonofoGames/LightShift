@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nonofogames.github.io/LightShift/sitemap.xml
