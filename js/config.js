@@ -9,7 +9,7 @@ window.SITE = {
      While action is null the site shows "coming soon" and collects nothing. */
   newsletter: { action: null, method: 'post', emailField: 'email', hidden: {} },
   /* Giving. partner stays null until a charity is chosen and checked. */
-  partner: { name: null, url: null, pledge: null },
+  partner: { name: 'SPCA Vereeniging & Vanderbijlpark', url: 'https://spca-ver.co.za/', pledge: null },
   /* Ledger: update by hand from PayPal activity, only donations that carry the note "Lightshift". */
   ledger: { currency: 'R', received: 0, count: 0, passedOn: 0, updated: '24 Dec 2026' }
 };
