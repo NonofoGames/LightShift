@@ -194,3 +194,50 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.1; letter-spacing:
   .card { transition: transform .18s; }
   .card:hover { transform: translateY(-4px); }
 }
+/* ---- Newsletter, Feel better, Do good ---- */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.small { font-size: .88rem; color: var(--muted); }
+.news { display: grid; gap: 12px; padding: 28px; border-radius: 22px; background: linear-gradient(120deg, #ffc83d, #ff9d4d 60%, #ff6b57); color: #1b1a3a; margin-bottom: 18px; }
+.news h2 { font-size: 1.6rem; font-weight: 800; color: #1b1a3a; }
+.news p { color: #1b1a3a; max-width: 60ch; margin: 4px 0 0; font-weight: 500; }
+.news .small { color: #3a2b00; }
+.news-form { display: flex; flex-wrap: wrap; gap: 10px; }
+.news-form input { flex: 1 1 220px; min-width: 0; min-height: 46px; padding: 10px 18px; border-radius: 999px; border: 2px solid #1b1a3a; background: #fff; color: #1b1a3a; font: 500 1rem var(--font-body); }
+.nav { flex-wrap: wrap; }
+.grid2 { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); margin-top: 24px; }
+.tile { min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 26px; box-shadow: var(--shadow); }
+.tile h2, .tile h3 { font-size: 1.35rem; font-weight: 800; margin-bottom: 8px; }
+.tile p { margin: 8px 0 0; }
+.tile.sun { background: var(--soft); }
+.tile.sky { background: #e1f0ff; color: #1b1a3a; }
+.tile.sky p, .tile.sky h2 { color: #1b1a3a; }
+.tile.rose { background: #ffe3e0; color: #1b1a3a; }
+.tile.rose p, .tile.rose h2, .tile.rose li { color: #1b1a3a; }
+.breath { display: grid; place-items: center; padding: 18px 0 6px; }
+.orb { width: 200px; height: 200px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff3b0, #ffc83d 55%, #ff9d4d); box-shadow: 0 0 60px rgba(255, 200, 61, .6); display: grid; place-items: center; font: 800 1.1rem var(--font-body); color: #1b1a3a; transform: scale(.6); }
+.orb.run { animation: breathe 14s ease-in-out infinite; }
+@keyframes breathe { 0% { transform: scale(.6); } 29% { transform: scale(1); } 57% { transform: scale(1); } 100% { transform: scale(.6); } }
+@media (prefers-reduced-motion: reduce) { .orb.run { animation: none; transform: scale(.85); } }
+.prompt { font: 700 1.5rem/1.3 var(--font-display); margin: 14px 0 16px; min-height: 5.2rem; }
+.todo { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 8px; }
+.todo label { display: flex; gap: 12px; align-items: center; min-height: 44px; padding: 8px 14px; border-radius: 14px; background: var(--bg); border: 1px solid var(--line); cursor: pointer; }
+.todo input { width: 22px; height: 22px; accent-color: #e5503a; flex: none; }
+.finder { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); margin-top: 20px; }
+.finder label { display: grid; gap: 6px; font-weight: 700; font-size: .9rem; }
+.finder input, .finder select { min-height: 46px; padding: 8px 14px; border-radius: 14px; border: 2px solid var(--line); background: var(--surface); color: var(--ink); font: 500 1rem var(--font-body); }
+.charity { display: grid; gap: 10px; }
+.charity .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag { padding: 4px 12px; border-radius: 999px; font-size: .8rem; font-weight: 700; background: var(--soft); color: var(--ink); }
+.tag.warn { background: #fff0c2; color: #5a3b00; }
+.charity .acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+.charity dl { margin: 0; display: grid; gap: 4px; font-size: .95rem; }
+.charity dt { font-weight: 700; display: inline; }
+.charity dd { display: inline; margin: 0; }
+.ledger { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); margin-top: 16px; }
+.ledger div { background: var(--bg); border: 1px solid var(--line); border-radius: 16px; padding: 16px; }
+.ledger b { display: block; font: 800 1.9rem var(--font-display); }
+.ledger span { font-size: .85rem; color: var(--muted); }
+.check { padding-left: 1.2em; }
+.check li { margin: 6px 0; }
+.tile h2, .tile h3 { margin-top: 0; }
+@media (max-width: 600px) { .nav a { padding: 8px 10px; font-size: .9rem; } }

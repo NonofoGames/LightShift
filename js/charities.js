@@ -1,0 +1,25 @@
+/* Vaal-region charities. Every entry comes from the organisation's own website (or the directory named),
+   checked on the date shown. "reg" says what we could and could not confirm. Add entries here. */
+window.CHARITIES = [
+  { id: 'lifeline-vaal', name: 'LifeLine Vaal Triangle', cause: 'Counselling and safety',
+    areas: ['Vereeniging', 'Meyerton', 'Sharpeville', 'Sebokeng'],
+    what: 'Free, confidential counselling, trauma debriefing and life-skills training, a shelter for abused women and children, and support at Thuthuzela Care Centres for survivors of sexual violence.',
+    address: '1 Monument Road, Duncanville, Vereeniging',
+    phones: [['Office', '016 428 1740'], ['24-hour crisis line', '016 428 1640']],
+    give: [['Give through GivenGain', 'https://www.givengain.com/cause/lifeline-vaal-triangle-7123'], ['Give through BackaBuddy', 'https://www.backabuddy.co.za/campaign/a-lifeline-for-lifeline-vaal']],
+    site: 'https://lifelinevaal.co.za/', reg: 'unconfirmed', checked: '24 Dec 2026' },
+  { id: 'spca-vereeniging', name: 'SPCA Vereeniging & Vanderbijlpark', cause: 'Animals',
+    areas: ['Vereeniging', 'Vanderbijlpark'],
+    what: 'Works to prevent cruelty to animals through education, law enforcement and rescue. Its donate page says gifts are tax deductible and a Section 18A certificate can be requested by email with proof of payment.',
+    address: 'Duncanville, Vereeniging',
+    phones: [['Office', '016 422 1505'], ['Emergencies', '083 292 5862']],
+    give: [['Open the SPCA donate page', 'https://spca-ver.co.za/index.php/donate/']],
+    site: 'https://spca-ver.co.za/', reg: 'unconfirmed', checked: '24 Dec 2026' },
+  { id: 'mow-meyerton', name: 'Meals on Wheels Meyerton', cause: 'Older people and food',
+    areas: ['Meyerton'],
+    what: 'Runs meal delivery, service centres for senior citizens, and old-age and frail-care homes, to help older people live with dignity.',
+    address: 'Meyerton (street address not given in the listing)',
+    phones: [['Phone', '016 362 2561']],
+    give: [],
+    site: 'https://sayellow.com/view/south-africa/meals-on-wheels-meyerton-head-office-in-meyerton', reg: 'directory', checked: '24 Dec 2026' }
+];

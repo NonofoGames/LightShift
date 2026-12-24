@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do good in the Vaal | Lightshift</title>
+<meta name="description" content="Find Vaal charities to support, check them before you give, and see how Lightshift donations are counted and passed on.">
+<link rel="canonical" href="https://nonofogames.github.io/LightShift/do-good.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lightshift">
+<meta property="og:title" content="Do good in the Vaal | Lightshift">
+<meta property="og:description" content="Find Vaal charities to support, check them before you give, and see how Lightshift donations are counted and passed on.">
+<meta property="og:url" content="https://nonofogames.github.io/LightShift/do-good.html">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DM+Mono:wght@500&family=Fraunces:opsz,wght@9..144,700;9..144,800;9..144,900&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D9KV2YQ6QS"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-D9KV2YQ6QS');</script>
+</head>
+<body data-page="good">
+
+<div id="site-header"></div>
+
+<main class="wrap page prose">
+  <header class="page-head">
+    <p class="eyebrow">Do good</p>
+    <h1>Support your community, starting in the Vaal.</h1>
+    <p class="muted">Good news is better when it leads to something. Find a local charity, check it, then give or volunteer.</p>
+  </header>
+
+  <section class="tile sun" aria-labelledby="i-h">
+    <h2 id="i-h">Lightshift's own giving</h2>
+    <div id="impact"></div>
+  </section>
+
+  <h2 style="margin-top:44px">Find a Vaal charity</h2>
+  <div class="finder">
+    <label>Search<input id="q" type="search" placeholder="Name or what they do"></label>
+    <label>Area<select id="area"><option value="">All Vaal areas</option></select></label>
+    <label>Cause<select id="cause"><option value="">All causes</option></select></label>
+  </div>
+  <p class="small" id="count" aria-live="polite"></p>
+  <div class="grid2" id="list"></div>
+
+  <section class="tile" style="margin-top:28px" aria-labelledby="c-h">
+    <h2 id="c-h">Check before you give</h2>
+    <ul class="check">
+      <li>Ask the charity for its <strong>NPO registration number</strong> and look it up with the Department of Social Development (<a href="https://www.gov.za/services/register-nonprofit-organisation" target="_blank" rel="noopener">how NPO registration works</a>).</li>
+      <li>If you want a tax certificate, check the charity is on <a href="https://www.sars.gov.za/businesses-and-employers/tax-exempt-institutions/approved-section18a-pbos" target="_blank" rel="noopener">SARS's list of approved Section 18A organisations</a>.</li>
+      <li>Pay only into the account or page shown on the charity's own website, and phone the office if anything looks different.</li>
+      <li>Be wary of anyone who pushes you to give fast or by cash to a person.</li>
+    </ul>
+    <p class="small">Lightshift lists these organisations from their own websites. We have not audited them. A listing is not an endorsement. Found a mistake, or run a Vaal charity? Tell us.</p>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/art.js"></script>
+<script src="js/charities.js"></script>
+<script src="js/app.js"></script>
+<script>LS.initChrome();</script>
+<script>
+(function(){
+  var S=window.SITE,C=window.CHARITIES,L=S.ledger,esc=function(t){return String(t).replace(/[&<>"]/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c];});};
+  var money=function(n){return L.currency+Number(n).toLocaleString('en-ZA');};
+  var imp=document.getElementById('impact');
+  var pledge=S.partner&&S.partner.name&&S.partner.pledge?'<p>'+esc(S.partner.pledge)+' goes to <strong>'+(S.partner.url?'<a href="'+esc(S.partner.url)+'" target="_blank" rel="noopener">'+esc(S.partner.name)+'</a>':esc(S.partner.name))+'</strong>.</p>':'<p>We are choosing a Vaal charity partner and checking its registration. Until it is named here, no pledge applies.</p>';
+  imp.innerHTML=pledge+'<div class="ledger"><div><b>'+money(L.received)+'</b><span>Received through Lightshift</span></div><div><b>'+L.count+'</b><span>Donations counted</span></div><div><b>'+money(L.passedOn)+'</b><span>Passed on to charity</span></div></div>'+
+   '<p class="small">Only PayPal payments with the note &ldquo;'+esc(S.paypalNote)+'&rdquo; are counted, not other payments to the same account. Updated by hand, last on '+esc(L.updated)+'.</p>'+
+   '<p><a class="btn btn-donate" href="'+esc(S.paypal)+'" target="_blank" rel="noopener">Donate to Lightshift</a></p><p class="small">Please add &ldquo;'+esc(S.paypalNote)+'&rdquo; in the PayPal note box.</p>';
+  var area=document.getElementById('area'),cause=document.getElementById('cause'),q=document.getElementById('q'),list=document.getElementById('list'),count=document.getElementById('count');
+  var areas={},causes={};C.forEach(function(c){c.areas.forEach(function(a){areas[a]=1;});causes[c.cause]=1;});
+  Object.keys(areas).sort().forEach(function(a){area.insertAdjacentHTML('beforeend','<option>'+esc(a)+'</option>');});
+  Object.keys(causes).sort().forEach(function(a){cause.insertAdjacentHTML('beforeend','<option>'+esc(a)+'</option>');});
+  function regTag(r){return r==='unconfirmed'?'<span class="tag warn">Registration number not yet confirmed by Lightshift</span>':'<span class="tag warn">Listed in a directory only. Check with the charity</span>';}
+  function render(){
+    var t=q.value.trim().toLowerCase(),out='',n=0;
+    C.forEach(function(c){
+      if(area.value&&c.areas.indexOf(area.value)<0)return;if(cause.value&&c.cause!==cause.value)return;
+      if(t&&(c.name+' '+c.what+' '+c.cause+' '+c.areas.join(' ')).toLowerCase().indexOf(t)<0)return;
+      n++;
+      var ph=c.phones.map(function(p){return '<div><dt>'+esc(p[0])+': </dt><dd><a href="tel:'+esc(p[1].replace(/\s/g,''))+'">'+esc(p[1])+'</a></dd></div>';}).join('');
+      var gv=c.give.map(function(g){return '<a class="btn btn-donate" href="'+esc(g[1])+'" target="_blank" rel="noopener">'+esc(g[0])+'</a>';}).join('');
+      out+='<article class="tile charity"><div class="tags"><span class="tag">'+esc(c.cause)+'</span>'+c.areas.map(function(a){return '<span class="tag">'+esc(a)+'</span>';}).join('')+'</div><h3>'+esc(c.name)+'</h3><p>'+esc(c.what)+'</p><dl><div><dt>Where: </dt><dd>'+esc(c.address)+'</dd></div>'+ph+'</dl>'+regTag(c.reg)+
+        '<div class="acts">'+gv+'<a class="btn btn-line" href="'+esc(c.site)+'" target="_blank" rel="noopener">Their website &#8599;</a></div><p class="small">Details from the organisation\'s own page, checked '+esc(c.checked)+'.</p></article>';
+    });
+    list.innerHTML=out||'<p>No match yet. Try fewer words, or clear the filters.</p>';
+    count.textContent=n+(n===1?' charity':' charities')+' shown';
+  }
+  [q,area,cause].forEach(function(e){e.addEventListener('input',render);});render();
+})();
+</script>
+</body>
+</html>

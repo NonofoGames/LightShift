@@ -1,6 +1,6 @@
 /* Shared page chrome and the two story views (Today, Archive). */
 (function () {
-  var A = window.LSART, CATS = A.CATS, esc = A.esc;
+  var A = window.LSART, CATS = A.CATS, esc = A.esc, SITE = window.SITE || { paypal: 'https://paypal.me/NonofoGames', owner: 'Nonofo Productions', newsletter: {} };
 
   function $(id) { return document.getElementById(id); }
   function parse(d) { var p = d.split('-').map(Number); return new Date(p[0], p[1] - 1, p[2], 12); }
@@ -14,20 +14,32 @@
 
   var LOGO = '<svg viewBox="0 0 40 40" aria-hidden="true"><g stroke="#f5b800" stroke-width="3" stroke-linecap="round"><path d="M20 2v5M20 33v5M2 20h5M33 20h5M7.3 7.3l3.5 3.5M29.2 29.2l3.5 3.5M7.3 32.7l3.5-3.5M29.2 10.8l3.5-3.5"/></g><circle cx="20" cy="20" r="8.5" fill="#ffc83d"/></svg>';
 
+  function newsletter() {
+    var n = SITE.newsletter || {};
+    var head = '<div class="news"><div><h2>Good news by email</h2><p>A short, sourced edition in your inbox. Free. Unsubscribe any time.</p></div>';
+    if (!n.action) return head + '<p class="small">The email edition opens soon. Check back.</p></div>';
+    var hid = '';
+    Object.keys(n.hidden || {}).forEach(function (k) { hid += '<input type="hidden" name="' + esc(k) + '" value="' + esc(n.hidden[k]) + '">'; });
+    return head + '<form class="news-form" action="' + esc(n.action) + '" method="' + esc(n.method || 'post') + '" target="_blank">' + hid +
+      '<label class="sr" for="nl-email">Email address</label><input id="nl-email" type="email" name="' + esc(n.emailField || 'email') + '" placeholder="you@example.com" required autocomplete="email">' +
+      '<button class="btn btn-solid" type="submit">Subscribe</button></form>' +
+      '<p class="small">We use your email only to send Lightshift. Nobody else gets it.</p></div>';
+  }
+
   function chrome() {
     var page = document.body.getAttribute('data-page');
     function cur(p) { return page === p ? ' aria-current="page"' : ''; }
     $('site-header').innerHTML =
       '<header class="site-header"><div class="wrap bar">' +
       '<a class="logo" href="index.html">' + LOGO + 'Lightshift</a>' +
-      '<nav class="nav" aria-label="Main"><a href="index.html"' + cur('today') + '>Today</a><a href="archive.html"' + cur('archive') + '>Archive</a><a href="about.html"' + cur('about') + '>About</a></nav>' +
-      '<a class="btn btn-donate" href="https://paypal.me/NonofoGames" target="_blank" rel="noopener">Donate</a>' +
+      '<nav class="nav" aria-label="Main"><a href="index.html"' + cur('today') + '>Today</a><a href="archive.html"' + cur('archive') + '>Archive</a><a href="feel-better.html"' + cur('feel') + '>Feel better</a><a href="do-good.html"' + cur('good') + '>Do good</a><a href="about.html"' + cur('about') + '>About</a></nav>' +
+      '<a class="btn btn-donate" href="' + SITE.paypal + '" target="_blank" rel="noopener">Donate</a>' +
       '</div></header>';
     $('site-footer').innerHTML =
-      '<footer class="site-footer"><div class="wrap foot">' +
+      '<footer class="site-footer"><div class="wrap foot">' + newsletter() +
       '<p class="own">Lightshift is a website of Nonofo Productions. Nonofo Productions is not a news outlet and does not report these stories.</p>' +
       '<p>Every story is a short summary of reporting by the publisher named on its card. Lightshift does not claim the stories as its own. Illustrations are drawn for Lightshift and are not photos from the original reports unless a photo credit says so.</p>' +
-      '<div class="foot-links"><a href="index.html">Today</a><a href="archive.html">Archive</a><a href="about.html">About</a><a href="https://paypal.me/NonofoGames" target="_blank" rel="noopener">Donate</a></div>' +
+      '<div class="foot-links"><a href="index.html">Today</a><a href="archive.html">Archive</a><a href="feel-better.html">Feel better</a><a href="do-good.html">Do good</a><a href="about.html">About</a><a href="' + SITE.paypal + '" target="_blank" rel="noopener">Donate</a></div>' +
       '<p>&copy; 2026 Nonofo Productions</p></div></footer>';
   }
 

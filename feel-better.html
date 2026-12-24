@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feel better | Lightshift</title>
+<meta name="description" content="Two-minute ways to lift a heavy day: a breathing exercise, one-good-thing prompts, tiny daily joys and a gentler news diet.">
+<link rel="canonical" href="https://nonofogames.github.io/LightShift/feel-better.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lightshift">
+<meta property="og:title" content="Feel better | Lightshift">
+<meta property="og:description" content="Two-minute ways to lift a heavy day: a breathing exercise, one-good-thing prompts, tiny daily joys and a gentler news diet.">
+<meta property="og:url" content="https://nonofogames.github.io/LightShift/feel-better.html">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DM+Mono:wght@500&family=Fraunces:opsz,wght@9..144,700;9..144,800;9..144,900&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D9KV2YQ6QS"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-D9KV2YQ6QS');</script>
+</head>
+<body data-page="feel">
+
+<div id="site-header"></div>
+
+<main class="wrap page prose">
+  <header class="page-head">
+    <p class="eyebrow">Feel better</p>
+    <h1>Small things that lift a heavy day.</h1>
+    <p class="muted">Take two minutes. Breathe, notice something good, do one kind thing. These are everyday ideas, not medical advice.</p>
+  </header>
+
+  <div class="grid2">
+    <section class="tile sky" aria-labelledby="b-h">
+      <h2 id="b-h">Breathe for one minute</h2>
+      <p>In for 4, hold for 4, out for 6. Follow the glow.</p>
+      <div class="breath"><div class="orb" id="orb" aria-live="polite">Ready</div></div>
+      <button class="btn btn-solid" id="breathBtn" type="button">Start</button>
+    </section>
+
+    <section class="tile sun" aria-labelledby="g-h">
+      <h2 id="g-h">One good thing</h2>
+      <p>Answer the prompt in your head, or write it down.</p>
+      <p class="prompt" id="prompt">What is one small thing that went well today?</p>
+      <button class="btn btn-line" id="promptBtn" type="button">Give me another</button>
+    </section>
+
+    <section class="tile" aria-labelledby="t-h">
+      <h2 id="t-h">Today's tiny joys</h2>
+      <p>Tick what you do. It resets tomorrow and stays on your device only.</p>
+      <ul class="todo" id="todo"></ul>
+      <p class="small" id="todoCount"></p>
+    </section>
+
+    <section class="tile" aria-labelledby="d-h">
+      <h2 id="d-h">A gentler news diet</h2>
+      <ul class="check">
+        <li>Pick one or two times a day to check the news, and stop there.</li>
+        <li>Turn off news alerts you do not need to act on.</li>
+        <li>Pair one hard story with one good one, then close the app.</li>
+        <li>Do something with your hands afterwards: cook, tidy, walk, plant.</li>
+        <li>Talk to a person. A short call beats an hour of scrolling.</li>
+      </ul>
+    </section>
+  </div>
+
+  <section class="tile rose" style="margin-top:20px" aria-labelledby="h-h">
+    <h2 id="h-h">If you are struggling</h2>
+    <p>Feeling low for a long time, or feeling unsafe, is a reason to talk to someone, not a reason to cope alone. In an emergency, call <strong>112</strong> from a mobile phone.</p>
+    <p>In the Vaal, <a href="https://lifelinevaal.co.za/" target="_blank" rel="noopener">LifeLine Vaal Triangle</a> lists a 24-hour crisis line on <strong>016 428 1640</strong> and a WhatsApp crisis line on <strong>063 924 8344</strong> (numbers from their website, checked 24 Dec 2026).</p>
+  </section>
+
+  <div class="band band-card">
+    <div><h2>Good for the mind, good for the town</h2><p>Ready to do something? Find a Vaal charity you can support.</p></div>
+    <a class="btn btn-donate" href="do-good.html">Do good near you</a>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/art.js"></script>
+<script src="js/app.js"></script>
+<script>LS.initChrome();</script>
+<script>
+(function(){
+  var prompts=['What is one small thing that went well today?','Who made your day easier recently, and how?','What is something ordinary you are glad you have?','Name a sound, smell or taste you enjoyed this week.','What did you finish today, even if it was small?','Who could you thank today?','What is a place that makes you feel calm?','What made you laugh recently?','What is one thing you learned this week?','What kindness did you see or receive lately?','What are you looking forward to?','What part of your body helped you today, and how?'];
+  var p=document.getElementById('prompt'),i=0;
+  document.getElementById('promptBtn').addEventListener('click',function(){i=(i+1+Math.floor(Math.random()*(prompts.length-1)))%prompts.length;p.textContent=prompts[i];});
+  var orb=document.getElementById('orb'),btn=document.getElementById('breathBtn'),timer=null,t0=0;
+  function label(){var t=((Date.now()-t0)/1000)%14;orb.textContent=t<4?'Breathe in':t<8?'Hold':'Breathe out';}
+  btn.addEventListener('click',function(){
+    if(timer){clearInterval(timer);timer=null;orb.classList.remove('run');orb.textContent='Ready';btn.textContent='Start';return;}
+    t0=Date.now();orb.classList.add('run');label();timer=setInterval(label,250);btn.textContent='Stop';
+  });
+  var ideas=['Drink a glass of water','Step outside for five minutes','Message someone you have not spoken to in a while','Tidy one small space','Say thank you to someone','Listen to a song you love','Do one thing for someone else','Read one good-news story on Lightshift'];
+  var key='ls-joys-'+new Date().toISOString().slice(0,10),done=[];
+  try{done=JSON.parse(localStorage.getItem(key)||'[]');}catch(e){}
+  var ul=document.getElementById('todo'),cnt=document.getElementById('todoCount');
+  function upd(){cnt.textContent=done.length+' of '+ideas.length+' done today'+(done.length===ideas.length?'. Lovely.':'.');}
+  ideas.forEach(function(t,n){var li=document.createElement('li'),l=document.createElement('label'),c=document.createElement('input');c.type='checkbox';c.checked=done.indexOf(n)>-1;
+    c.addEventListener('change',function(){var k=done.indexOf(n);if(c.checked&&k<0)done.push(n);if(!c.checked&&k>-1)done.splice(k,1);try{localStorage.setItem(key,JSON.stringify(done));}catch(e){}upd();});
+    l.appendChild(c);l.appendChild(document.createTextNode(t));li.appendChild(l);ul.appendChild(li);});
+  upd();
+})();
+</script>
+</body>
+</html>
