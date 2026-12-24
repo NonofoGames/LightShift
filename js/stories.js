@@ -2,7 +2,7 @@
    To add a new day, add stories with a new `edition` date (YYYY-MM-DD).
    Optional photo: img: { url, credit, creditUrl } */
 (function () {
-  var D = '2026-12-19', D2 = '2026-12-20', D3 = '2026-12-21', D4 = '2026-12-22', D5 = '2026-12-23';
+  var D = '2026-12-19', D2 = '2026-12-20', D3 = '2026-12-21', D4 = '2026-12-22', D5 = '2026-12-23', D6 = '2026-12-24';
   var GGG5 = { name: 'Good Good Good roundup, 5 Dec 2026', url: 'https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026' };
   var GGG12 = { name: 'Good Good Good roundup, 12 Dec 2026', url: 'https://www.goodgoodgood.co/articles/good-news-this-week-december-12-2026' };
 
@@ -268,6 +268,27 @@
       title: 'East Anglia Three offshore wind farm begins generating power',
       summary: 'The UK project has started producing electricity from 85 turbines totalling 1.2 gigawatts. Once all 95 planned turbines are running it is expected to reach 1.4 gigawatts.',
       note: "Good News Network's headline says 1 million UK homes and calls it the largest in the world; the article text mentions 1.3 million homes at full capacity, so Lightshift gives the capacity figures only.",
-      when: 'Published 23 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/' }, alt: 'Offshore wind turbines' }
+      when: 'Published 23 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/' }, alt: 'Offshore wind turbines' },
+    { n: 63, edition: D6, cat: 'nature', glyph: 'fish',
+      title: 'Drowned ancient forests off Mozambique now shelter reef-like marine life',
+      summary: 'Researchers from the Bazaruto Center for Scientific Studies surveyed three underwater "peat reefs" and a nearby coral reef. Each peat reef held 26 to 36 small fish species, at biodiversity levels similar to coral reefs. The peat formed roughly 300 to 5,000 years ago. The findings appear in Scientific Reports.',
+      when: 'Published 22 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/' }, alt: 'A fish' },
+    { n: 64, edition: D6, cat: 'law', glyph: 'scale',
+      title: 'New York City becomes the second US city to ban surveillance pricing',
+      summary: 'Legislation passed in mid-December bars online retailers from setting personalised prices based on personal data such as income, household size, browsing history or device type. Seattle was the first US city to ban it.',
+      note: "The source does not give a date when New York's rule takes effect.",
+      when: 'Published 22 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/' }, alt: 'Scales of justice' },
+    { n: 65, edition: D6, cat: 'kind', glyph: 'heart',
+      title: 'Three fifth graders raised more than $4,500 for their teacher with a hot chocolate stand',
+      summary: "Danny, Ari and Devyn from Polk Elementary School in Ogden, Utah, raised the money for their teacher Melissa Port's family after her husband Jeremie was diagnosed with a grade 3 astrocytoma.",
+      when: 'Published 22 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/' }, alt: 'A heart' },
+    { n: 66, edition: D6, cat: 'kind', glyph: 'heart',
+      title: 'A faint cry led rescuers to a six-year-old lost overnight on an Arizona mountain',
+      summary: 'Genghis Ahmed got separated from his family on a hike in the Santa Catalina Mountains near Tucson. More than 50 people searched through a freezing night. A homeowner heard a child calling the next day, and a rescue medical director found him after the helicopter had left and searchers went quiet.',
+      when: 'Published 22 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/' }, alt: 'A heart' },
+    { n: 67, edition: D6, cat: 'nature', glyph: 'tree',
+      title: 'Festival urine is being turned into fertiliser to grow native trees in Wales',
+      summary: 'Bristol startup NPK Recovery uses bacteria to convert urine collected at festivals such as Green Gathering, Boomtown and Green Man into liquid fertiliser. In a three-year trial, the charity Stump Up For Trees is growing up to 4,500 native trees from seed, using 540 litres of fertiliser made from 1,800 litres of urine.',
+      when: 'Published 21 Dec 2026', src: { name: 'Positive News', url: 'https://www.positive.news/society/wee-cycling-the-startup-feeding-trees-with-festival-waste/' }, alt: 'A tree' }
   ];
 })();
