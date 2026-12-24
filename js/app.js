@@ -38,6 +38,7 @@
     $('site-footer').innerHTML =
       '<footer class="site-footer"><div class="wrap foot">' + newsletter() +
       '<p class="own">Lightshift is a website of Nonofo Productions. Nonofo Productions is not a news outlet and does not report these stories.</p>' +
+      (SITE.contactEmail ? '<p class="own">Contact: <a href="mailto:' + esc(SITE.contactEmail) + '">' + esc(SITE.contactEmail) + '</a></p>' : '') +
       '<p>Every story is a short summary of reporting by the publisher named on its card. Lightshift does not claim the stories as its own. Illustrations are drawn for Lightshift and are not photos from the original reports unless a photo credit says so.</p>' +
       '<div class="foot-links"><a href="index.html">Today</a><a href="archive.html">Archive</a><a href="feel-better.html">Feel better</a><a href="do-good.html">Do good</a><a href="about.html">About</a><a href="' + SITE.paypal + '" target="_blank" rel="noopener">Donate</a></div>' +
       '<p>&copy; 2026 Nonofo Productions</p></div></footer>';
