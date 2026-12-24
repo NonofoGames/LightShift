@@ -247,6 +247,27 @@
     { n: 57, edition: D5, cat: 'energy', glyph: 'car',
       title: 'Electric car sales jumped in several countries after the Hormuz crisis',
       summary: 'Ember data reported by Positive News shows electric car sales growth from March to August of 165% in New Zealand, 136% in Australia, 124% in Chile and 58% in India, compared with 11%, 5%, 7% and 17% in the previous six months.',
-      when: 'Found in the Positive News roundup, week 51', src: { name: 'Ember', url: null }, via: PN51, alt: 'An electric car' }
+      when: 'Found in the Positive News roundup, week 51', src: { name: 'Ember', url: null }, via: PN51, alt: 'An electric car' },
+    { n: 58, edition: D5, cat: 'nature', glyph: 'drop',
+      title: "A man spent seven years cleaning Portugal's coastline of plastic",
+      summary: 'Andreas Noe, a German-born traveller known as the Trash Traveller, began in 2019 with a 715-mile walk along mainland Portugal. He reportedly collected an estimated 1.6 tons of plastic and 1.1 million cigarette butts, and extended the work to Madeira, Porto Santo and all nine inhabited Azores islands.',
+      when: 'Published 23 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/' }, alt: 'A water drop' },
+    { n: 59, edition: D5, cat: 'law', glyph: 'scale',
+      title: 'A Memphis judge freed a man who spent nearly 20 years in prison',
+      summary: 'Judge Javier Bailey II vacated the conviction of Andrew Hayes, 45, who was convicted in 2010 of a 2007 killing and sentenced to life. Prosecutors declined to retry the case, so the charges were dismissed and Hayes was released at a hearing on 18 December.',
+      when: 'Published 23 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/' }, alt: 'Scales of justice' },
+    { n: 60, edition: D5, cat: 'kind', glyph: 'heart',
+      title: 'Operation Christmas Drop delivered a record 300 bundles to Pacific islands',
+      summary: 'In its 75th year, the US military airlift dropped food, supplies and gifts to 63 islands, reaching more than 40,000 residents. Flights left Guam and Japan with Australian aircraft joining, and 427 volunteers gave more than 13,500 hours.',
+      when: 'Published 23 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/' }, alt: 'A heart' },
+    { n: 61, edition: D5, cat: 'kind', glyph: 'heart',
+      title: 'A 102-year-old has stitched about 129 Christmas ornaments for her great-grandchildren',
+      summary: 'Toni "Mimmie" Tuttle of Naples, Florida, has made needlepoint and petit point ornaments over 22 years for her nine great-grandchildren in four states. This year\'s nine are already posted, and she has started the 2027 ones.',
+      when: 'Published 23 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/' }, alt: 'A heart' },
+    { n: 62, edition: D5, cat: 'energy', glyph: 'turbines',
+      title: 'East Anglia Three offshore wind farm begins generating power',
+      summary: 'The UK project has started producing electricity from 85 turbines totalling 1.2 gigawatts. Once all 95 planned turbines are running it is expected to reach 1.4 gigawatts.',
+      note: "Good News Network's headline says 1 million UK homes and calls it the largest in the world; the article text mentions 1.3 million homes at full capacity, so Lightshift gives the capacity figures only.",
+      when: 'Published 23 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/' }, alt: 'Offshore wind turbines' }
   ];
 })();
