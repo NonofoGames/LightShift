@@ -2,7 +2,7 @@
    To add a new day, add stories with a new `edition` date (YYYY-MM-DD).
    Optional photo: img: { url, credit, creditUrl } */
 (function () {
-  var D = '2026-12-19', D2 = '2026-12-20', D3 = '2026-12-21', D4 = '2026-12-22', D5 = '2026-12-23', D6 = '2026-12-24';
+  var D = '2026-12-19', D2 = '2026-12-20', D3 = '2026-12-21', D4 = '2026-12-22', D5 = '2026-12-23', D6 = '2026-12-24', D7 = '2026-12-25';
   var GGG5 = { name: 'Good Good Good roundup, 5 Dec 2026', url: 'https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026' };
   var GGG12 = { name: 'Good Good Good roundup, 12 Dec 2026', url: 'https://www.goodgoodgood.co/articles/good-news-this-week-december-12-2026' };
 
@@ -289,6 +289,26 @@
     { n: 67, edition: D6, cat: 'nature', glyph: 'tree',
       title: 'Festival urine is being turned into fertiliser to grow native trees in Wales',
       summary: 'Bristol startup NPK Recovery uses bacteria to convert urine collected at festivals such as Green Gathering, Boomtown and Green Man into liquid fertiliser. In a three-year trial, the charity Stump Up For Trees is growing up to 4,500 native trees from seed, using 540 litres of fertiliser made from 1,800 litres of urine.',
-      when: 'Published 21 Dec 2026', src: { name: 'Positive News', url: 'https://www.positive.news/society/wee-cycling-the-startup-feeding-trees-with-festival-waste/' }, alt: 'A tree' }
+      when: 'Published 21 Dec 2026', src: { name: 'Positive News', url: 'https://www.positive.news/society/wee-cycling-the-startup-feeding-trees-with-festival-waste/' }, alt: 'A tree' },
+    { n: 68, edition: D7, cat: 'nature', glyph: 'paw',
+      title: "Otters are back on Seoul's Han River after about 30 years",
+      summary: 'Eurasian otters were locally extinct in Seoul after 1986. Scientists recorded one otter in 2016, at least 15 in 2022 and 27 by 2026. The article credits riverfront restoration that began in 1997, which replaced concrete embankments with more natural banks.',
+      when: 'Published 24 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/' }, alt: 'An otter' },
+    { n: 69, edition: D7, cat: 'kind', glyph: 'shield',
+      title: 'Three inmates ran into a burning Kentucky home and carried out two children and their grandmother',
+      summary: "The men from the Logan County Detention Center in Russellville saw smoke on their morning commute and went inside. They brought out a 2-year-old, a 4-year-old and the children's grandmother. Nobody was hurt, and the county later commended the men.",
+      when: 'Published 24 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/' }, alt: 'A shield' },
+    { n: 70, edition: D7, cat: 'health', glyph: 'heart',
+      title: 'Twins born at 23 weeks are home for their first Christmas together',
+      summary: 'Case and Cooper Brown of Katy, Texas, were born at 23 weeks and 4 days, each weighing 1 pound 9 ounces, and were treated at Memorial Hermann TMC. Cooper spent 509 days in the NICU. Both are now home, though both still use feeding tubes.',
+      when: 'Published 24 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/nicu-twins-first-christmas/' }, alt: 'A heart' },
+    { n: 71, edition: D7, cat: 'nature', glyph: 'tree',
+      title: 'A designer built an app that maps ancient trees worth a detour',
+      summary: "Hidde Burgmans created Ancient Trees after a work trip to Lisbon. Users have listed thousands of trees in dozens of countries, including 608 in 125 US cities, and Lisbon locals have added 38 to the city's list.",
+      when: 'Published 24 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/' }, alt: 'A tree' },
+    { n: 72, edition: D7, cat: 'kind', glyph: 'burst',
+      title: 'A Deaf Santa signed back to Deaf children at a Maryland community centre',
+      summary: "On 20 December at the Maryland Deaf Community Center in Frederick, Santa signed with more than 75 children. The centre opened in August and plans more events, including a New Year's Eve party.",
+      when: 'Published 23 Dec 2026', src: { name: 'Good Good Good', url: 'https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland' }, alt: 'A star burst' }
   ];
 })();
