@@ -309,6 +309,24 @@
     { n: 72, edition: D7, cat: 'kind', glyph: 'burst',
       title: 'A Deaf Santa signed back to Deaf children at a Maryland community centre',
       summary: "On 20 December at the Maryland Deaf Community Center in Frederick, Santa signed with more than 75 children. The centre opened in August and plans more events, including a New Year's Eve party.",
-      when: 'Published 23 Dec 2026', src: { name: 'Good Good Good', url: 'https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland' }, alt: 'A star burst' }
+      when: 'Published 23 Dec 2026', src: { name: 'Good Good Good', url: 'https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland' }, alt: 'A star burst' },
+    { n: 73, edition: D6, cat: 'kind', glyph: 'heart',
+      title: 'A new book collects true stories of people who overcame deep divides',
+      summary: "Martin Wright's Positive News piece on Maurits Chabot's book The Divide includes Rwandan genocide survivor Alice Mukarurinda, who later became friends with the Hutu man who had attacked her, and a Wyoming bank robber who now shares a friendship with the police officer he shot. Chabot's message is that curiosity and one-to-one conversation can turn anger into understanding.",
+      when: 'Published 24 Dec 2026', src: { name: 'Positive News', url: 'https://www.positive.news/society/how-forgiveness-and-friendship-can-overcome-hatred/' }, alt: 'A heart' },
+    { n: 74, edition: D6, cat: 'kind', glyph: 'heart',
+      title: 'A Seattle embroiderer removes deadnames from Christmas stockings for free',
+      summary: 'Molly Hottle, who runs Seattle Chainstitch Massacre, uses a 1930s chainstitch machine to re-stitch stockings. After her 22 December Instagram post, 40 people asked her to redo stockings for their children, friends and themselves.',
+      when: 'Published 22 Dec 2026', src: { name: 'Good Good Good', url: 'https://www.goodgoodgood.co/articles/deadnames-christmas-stocking-embroidery' }, alt: 'A heart' },
+    { n: 75, edition: D7, cat: 'health', glyph: 'shield',
+      title: 'Reusable hospital gowns made for up to 100 washes get a $12.5 million boost',
+      summary: 'Philadelphia company AmorSui makes reusable isolation gowns and lab coats. Swiss investor Una Terra announced a $12.5 million Series A round on 2 December to fund US sales, product development and reuse and recycling systems.',
+      note: "The claim that one gown replaces 100 single-use gowns is the company's own figure.",
+      when: 'Published 25 Dec 2026', src: { name: 'Karmactive', url: 'https://www.karmactive.com/reusable-hospital-isolation-gowns-100-washes-amorsui/' }, alt: 'A shield' },
+    { n: 76, edition: D7, cat: 'nature', glyph: 'tree',
+      title: 'An enzyme meant to help compostable food packaging break down passes an EU safety review',
+      summary: 'The European Food Safety Authority found no safety concern for consumers from the enzyme subtilisin, used to help plant-based PLA plastic biodegrade, when used as assessed. The EU has not yet authorised it for food-contact use.',
+      note: 'A safety opinion is not an authorisation. The EU still has to decide.',
+      when: 'Published 25 Dec 2026', src: { name: 'Karmactive', url: 'https://www.karmactive.com/compostable-food-packaging-enzyme-efsa-safety-review-2028-rule/' }, alt: 'A tree' }
   ];
 })();
