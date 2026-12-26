@@ -2,7 +2,7 @@
    To add a new day, add stories with a new `edition` date (YYYY-MM-DD).
    Optional photo: img: { url, credit, creditUrl } */
 (function () {
-  var D = '2026-12-19', D2 = '2026-12-20', D3 = '2026-12-21', D4 = '2026-12-22', D5 = '2026-12-23', D6 = '2026-12-24', D7 = '2026-12-25';
+  var D = '2026-12-19', D2 = '2026-12-20', D3 = '2026-12-21', D4 = '2026-12-22', D5 = '2026-12-23', D6 = '2026-12-24', D7 = '2026-12-25', D8 = '2026-12-26';
   var GGG5 = { name: 'Good Good Good roundup, 5 Dec 2026', url: 'https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026' };
   var GGG12 = { name: 'Good Good Good roundup, 12 Dec 2026', url: 'https://www.goodgoodgood.co/articles/good-news-this-week-december-12-2026' };
 
@@ -327,6 +327,24 @@
       title: 'An enzyme meant to help compostable food packaging break down passes an EU safety review',
       summary: 'The European Food Safety Authority found no safety concern for consumers from the enzyme subtilisin, used to help plant-based PLA plastic biodegrade, when used as assessed. The EU has not yet authorised it for food-contact use.',
       note: 'A safety opinion is not an authorisation. The EU still has to decide.',
-      when: 'Published 25 Dec 2026', src: { name: 'Karmactive', url: 'https://www.karmactive.com/compostable-food-packaging-enzyme-efsa-safety-review-2028-rule/' }, alt: 'A tree' }
+      when: 'Published 25 Dec 2026', src: { name: 'Karmactive', url: 'https://www.karmactive.com/compostable-food-packaging-enzyme-efsa-safety-review-2028-rule/' }, alt: 'A tree' },
+    { n: 77, edition: D7, cat: 'kind', glyph: 'heart',
+      title: 'An 81-year-old lawn mower can retire after a viral video raised about $669,000',
+      summary: 'Paul McCarthy had mowed lawns seven days a week to support himself and his wife. A video by Melbourne creators Samuel Weidenhofer and Nathan Stafford led to a GoFundMe with more than 27,000 donations. He has stopped taking paid jobs, but still mows free for clients in need.',
+      when: 'Published 25 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/' }, alt: 'A heart' },
+    { n: 78, edition: D7, cat: 'kind', glyph: 'heart',
+      title: "A company turned an old ambulance into Santa's sleigh for a toy drive",
+      summary: 'Lease End bought a 1990 Ford F-350 ambulance and rebuilt it with Christmas lights, speakers and a snow machine. It delivered gifts for families through the local United Way Sub for Santa programme.',
+      note: 'The article does not name the city or say how many gifts were delivered.',
+      when: 'Published 25 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/' }, alt: 'A heart' },
+    { n: 79, edition: D8, cat: 'kind', glyph: 'heart',
+      title: 'A 17-year-old has collected more than 20,000 winter items over ten years',
+      summary: 'Aiden Silverton of Fort Thomas, Kentucky, known as The Sock Kid, is ending his final clothing drive. His socks, hats, gloves, scarves and coats first went to the Henry Hosea House soup kitchen and to students at two schools in Newport.',
+      when: 'Published 25 Dec 2026', src: { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/' }, alt: 'A heart' },
+    { n: 80, edition: D8, cat: 'kind', glyph: 'burst',
+      title: 'Readers name the ways the world has changed for the better in their lifetimes',
+      summary: 'Positive News asked readers. They pointed to a former opencast coal mine near Leeds that became an RSPB nature reserve, kerbside recycling, and solar panels and electric cars spreading in one village. They also cited greater LGBTQ+ acceptance, smoke-free public places, and drug services becoming supportive rather than punitive.',
+      note: "These are readers' own examples, not a study.",
+      when: 'Published 22 Dec 2026', src: { name: 'Positive News', url: 'https://www.positive.news/society/how-the-world-has-changed-for-the-better-in-your-lifetime-according-to-you/' }, alt: 'A star burst' }
   ];
 })();

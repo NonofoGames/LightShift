@@ -28,7 +28,7 @@
 <main class="wrap page prose">
   <header class="page-head">
     <p class="eyebrow">Do good</p>
-    <h1>Support your community, starting in the Vaal.</h1>
+    <h1>Support your community, from the Vaal across Gauteng.</h1>
     <p class="muted">Good news is better when it leads to something. Find a local charity, check it, then give or volunteer.</p>
   </header>
 
@@ -37,10 +37,10 @@
     <div id="impact"></div>
   </section>
 
-  <h2 style="margin-top:44px">Find a Vaal charity</h2>
+  <h2 style="margin-top:44px">Find a charity</h2>
   <div class="finder">
     <label>Search<input id="q" type="search" placeholder="Name or what they do"></label>
-    <label>Area<select id="area"><option value="">All Vaal areas</option></select></label>
+    <label>Area<select id="area"><option value="">All areas</option></select></label>
     <label>Cause<select id="cause"><option value="">All causes</option></select></label>
   </div>
   <p class="small" id="count" aria-live="polite"></p>
@@ -54,7 +54,7 @@
       <li>Pay only into the account or page shown on the charity's own website, and phone the office if anything looks different.</li>
       <li>Be wary of anyone who pushes you to give fast or by cash to a person.</li>
     </ul>
-    <p class="small">Lightshift lists these organisations from their own websites. We have not audited them. A listing is not an endorsement. Found a mistake, or run a Vaal charity? Tell us.</p>
+    <p class="small">Lightshift lists these organisations from their own websites. Registration numbers shown are copied from those sites and have not been checked against the registers. We have not audited them. A listing is not an endorsement. Found a mistake, or run a Vaal charity? Tell us.</p>
   </section>
 </main>
 
@@ -77,7 +77,7 @@
   var areas={},causes={};C.forEach(function(c){c.areas.forEach(function(a){areas[a]=1;});causes[c.cause]=1;});
   Object.keys(areas).sort().forEach(function(a){area.insertAdjacentHTML('beforeend','<option>'+esc(a)+'</option>');});
   Object.keys(causes).sort().forEach(function(a){cause.insertAdjacentHTML('beforeend','<option>'+esc(a)+'</option>');});
-  function regTag(r){return r==='unconfirmed'?'<span class="tag warn">Registration number not yet confirmed by Lightshift</span>':'<span class="tag warn">Listed in a directory only. Check with the charity</span>';}
+  function regTag(r,t){if(r==='shown')return '<span class="tag warn">'+esc(t)+'. Check it on the register</span>';return r==='unconfirmed'?'<span class="tag warn">Registration number not yet confirmed by Lightshift</span>':'<span class="tag warn">Listed in a directory only. Check with the charity</span>';}
   function render(){
     var t=q.value.trim().toLowerCase(),out='',n=0;
     C.forEach(function(c){
@@ -86,7 +86,7 @@
       n++;
       var ph=c.phones.map(function(p){return '<div><dt>'+esc(p[0])+': </dt><dd><a href="tel:'+esc(p[1].replace(/\s/g,''))+'">'+esc(p[1])+'</a></dd></div>';}).join('');
       var gv=c.give.map(function(g){return '<a class="btn btn-donate" href="'+esc(g[1])+'" target="_blank" rel="noopener">'+esc(g[0])+'</a>';}).join('');
-      out+='<article class="tile charity"><div class="tags"><span class="tag">'+esc(c.cause)+'</span>'+c.areas.map(function(a){return '<span class="tag">'+esc(a)+'</span>';}).join('')+'</div><h3>'+esc(c.name)+'</h3><p>'+esc(c.what)+'</p><dl><div><dt>Where: </dt><dd>'+esc(c.address)+'</dd></div>'+ph+'</dl>'+regTag(c.reg)+
+      out+='<article class="tile charity"><div class="tags"><span class="tag">'+esc(c.cause)+'</span>'+c.areas.map(function(a){return '<span class="tag">'+esc(a)+'</span>';}).join('')+'</div><h3>'+esc(c.name)+'</h3><p>'+esc(c.what)+'</p><dl><div><dt>Where: </dt><dd>'+esc(c.address)+'</dd></div>'+ph+'</dl>'+regTag(c.reg,c.regText)+
         '<div class="acts">'+gv+'<a class="btn btn-line" href="'+esc(c.site)+'" target="_blank" rel="noopener">Their website &#8599;</a></div><p class="small">Details from the organisation\'s own page, checked '+esc(c.checked)+'.</p></article>';
     });
     list.innerHTML=out||'<p>No match yet. Try fewer words, or clear the filters.</p>';
